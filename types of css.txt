@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta>
+<meta>
+<title>Document</title>
+</head>
+<body>
+   <h1> Types of S:Inline</h1>
+   <p style="fornt-size:30px; color:blue; text-align:justify;text-decoration:underline;">Inline CSS is a type of CSS (Cascading Style Sheets) used to apply styles directly to an HTML element by using the style attribute. It allows us to change the appearance of an individual HTML element, such as text color, font size, background color, font family, and text alignment. Inline CSS is written inside the opening HTML tag.</p>
+   <p style="fornt-size:30px; color:green; text-align:justify;text-decoration:overline;">. For example, <p style="color: red; font-size: 20px;">Hello World</p> changes the paragraph text color to red and its font size to 20 pixels. Inline CSS is easy to use and does not require a separate CSS file. However, it makes HTML code longer and is difficult to maintain when styling many elements.</p>
+ <p style="fornt-size:30px; color:red; text-align:justify;text-decoration:line-through;"> Inline CSS is easy to understand and use, especially when we want to apply a style to a single element. It is also useful for making quick changes to the appearance of a webpage without creating a separate CSS file. However, inline CSS has some disadvantages because it makes HTML code longer, reduces code readability, and makes website maintenance difficult when many elements need similar styles. It also does not allow us to reuse the same styles easily on different pages. Therefore, inline CSS is generally suitable for small styling tasks and individual HTML elements rather than large websites.</p>
+</body>
+<html>
+
+CSS
